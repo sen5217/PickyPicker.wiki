@@ -25,16 +25,16 @@ These are common Git commands used in various situations:
    show      Show various types of objects\
    status    Show the working tree status
 
-grow, mark and tweak your common history
-   branch    List, create, or delete branches
-   commit    Record changes to the repository
-   merge     Join two or more development histories together
-   rebase    Reapply commits on top of another base tip
-   reset     Reset current HEAD to the specified state
-   switch    Switch branches
+**grow, mark and tweak your common history**\
+   branch    List, create, or delete branches\
+   commit    Record changes to the repository\
+   merge     Join two or more development histories together\
+   rebase    Reapply commits on top of another base tip\
+   reset     Reset current HEAD to the specified state\
+   switch    Switch branches\
    tag       Create, list, delete or verify a tag object signed with GPG
 
-collaborate (see also: git help workflows)
-   fetch     Download objects and refs from another repository
-   pull      Fetch from and integrate with another repository or a local branch
+**collaborate (see also: git help workflows)**\
+   fetch     Download objects and refs from another repository\
+   pull      Fetch from and integrate with another repository or a local branch\
    push      Update remote refs along with associated objects
